@@ -105,9 +105,18 @@ jobs:
             fi
 
             # Bez tego sekretu backend wstaje, ale galeria klienta zwraca 500 przy
-            # wpisaniu kodu — lepiej zatrzymać deploy niż wydać ją cicho zepsutą.
-            if [ -z "$(sanitize "${GALLERY_ACCESS_TOKEN_SECRET}")" ]; then
-              echo "Brak sekretu PROD_GALLERY_ACCESS_TOKEN_SECRET (min. 32 znaki) — galeria zdjęć nie zadziała." >&2
+            # wpisaniu kodu. Sekret z GitHuba (PROD_GALLERY_ACCESS_TOKEN_SECRET) ma
+            # pierwszeństwo; bez niego klucz powstaje raz na serwerze i zostaje
+            # w pliku poza repo, więc kolejne deploye nie unieważniają dostępu.
+            GALLERY_SECRET_FILE="$HOME/.sq-gallery-access-token-secret"
+            if [ -z "$(sanitize "${GALLERY_ACCESS_TOKEN_SECRET:-}")" ]; then
+              if [ ! -s "$GALLERY_SECRET_FILE" ]; then
+                (umask 077; openssl rand -base64 48 | tr -d '\n/+=' > "$GALLERY_SECRET_FILE")
+              fi
+              GALLERY_ACCESS_TOKEN_SECRET="$(cat "$GALLERY_SECRET_FILE")"
+            fi
+            if [ "$(sanitize "${GALLERY_ACCESS_TOKEN_SECRET}" | wc -c)" -lt 32 ]; then
+              echo "GALLERY_ACCESS_TOKEN_SECRET ma mniej niż 32 znaki — galeria zdjęć nie zadziała." >&2
               exit 1
             fi
 
