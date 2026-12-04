@@ -209,6 +209,61 @@ export const LOCATION_AREAS: readonly LocationArea[] = [
       },
     ],
   },
+  {
+    slug: "integracja-firmowa-mazury",
+    name: "Mazury",
+    title: "Integracja firmowa na Mazurach: gry oparte na legendach mazurskich",
+    metaTitle: "Integracja firmowa na Mazurach | SQ-Events",
+    metaDescription:
+      "Gry terenowe i hotelowe dla firm na Mazurach, ze scenariuszami opartymi na legendach mazurskich. Przyjeżdżamy z tabletami, prowadzącymi i scenariuszem do hotelu nad jeziorem.",
+    lead: "Mazury to jeden z najczęstszych kierunków wyjazdów integracyjnych firm z Warszawy: jeziora, lasy i hotele konferencyjne nad wodą. Przyjeżdżamy tam z tabletami, prowadzącymi i scenariuszem — a gra opowiada o miejscu, w którym jesteście.",
+    areaServed: [
+      { type: "Place", name: "Mazury" },
+      { type: "AdministrativeArea", name: "województwo warmińsko-mazurskie" },
+      { type: "City", name: "Giżycko" },
+      { type: "City", name: "Mikołajki" },
+      { type: "City", name: "Mrągowo" },
+    ],
+    body: [
+      "Mamy scenariusze oparte na legendach mazurskich. Zamiast przypadkowej fabuły drużyny poznają lokalne podania, miejsca i historię regionu — rozwiązują zagadki i zadania, które z nich wyrastają. Dbamy o to, żeby gra szanowała lokalną kulturę i pokazywała Mazury z innej strony niż tylko jezioro za oknem hotelu.",
+      "Gra terenowa może prowadzić brzegiem jeziora, przez las albo po terenie ośrodka, z punktami oznaczonymi kodami QR. Przy złej pogodzie przenosimy ją do budynku jako grę hotelową, a wieczorem możemy dołożyć quiz drużynowy Ryzykanci.",
+      "Zadania o Waszej firmie wplatamy w scenariusz tak samo jak w innych grach, a zespoły międzynarodowe grają w swoim języku: po polsku, angielsku, ukraińsku lub rosyjsku.",
+    ],
+    placesHeading: "Gdzie możemy zagrać na Mazurach",
+    places: [
+      "Hotele i ośrodki konferencyjne nad jeziorami — m.in. w okolicach Giżycka, Mikołajek i Mrągowa",
+      "Brzegi jezior, lasy i szlaki wokół obiektu — gra terenowa z mapą i kodami QR",
+      "Sale konferencyjne i części wspólne hotelu — gra hotelowa niezależna od pogody",
+      "Wieczór po kolacji — quiz drużynowy Ryzykanci",
+    ],
+    faq: [
+      {
+        question: "Czy przyjeżdżacie na Mazury?",
+        answer:
+          "Tak. Przyjeżdżamy z tabletami, prowadzącymi i scenariuszem do hotelu lub ośrodka, w którym macie wyjazd. Wycenę podajemy po rozmowie o liczbie osób, terminie i miejscu.",
+      },
+      {
+        question: "Na czym polegają gry oparte na legendach mazurskich?",
+        answer:
+          "Fabuła gry wyrasta z lokalnych podań i historii regionu. Drużyny poznają je, rozwiązując zadania na trasie lub w hotelu, więc integracja jest jednocześnie spotkaniem z miejscem, w którym jesteście.",
+      },
+      {
+        question: "Czy scenariusz z legendami sprawdzi się w zespole międzynarodowym?",
+        answer:
+          "Tak. Aplikacja prowadzi zadania po polsku, angielsku, ukraińsku i rosyjsku, więc każda drużyna poznaje legendy w swoim języku.",
+      },
+      {
+        question: "Co jeśli na Mazurach będzie padać?",
+        answer:
+          "Grę planujemy z wariantem w budynku. Gra hotelowa korzysta z sal i części wspólnych obiektu, więc pogoda nie odwołuje integracji.",
+      },
+      {
+        question: "Dla ilu osób jest gra na Mazurach?",
+        answer:
+          "Od kilkunastu do kilkuset uczestników. Każda drużyna dostaje swój tablet, a trasy mogą startować równolegle.",
+      },
+    ],
+  },
 ];
 
 export function findLocationArea(slug: string): LocationArea | undefined {

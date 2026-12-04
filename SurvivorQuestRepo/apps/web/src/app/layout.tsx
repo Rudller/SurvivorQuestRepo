@@ -120,6 +120,7 @@ export default function RootLayout({
           { "@type": "AdministrativeArea", name: "województwo mazowieckie" },
           { "@type": "City", name: "Serock" },
           { "@type": "Place", name: "Zalew Zegrzyński" },
+          { "@type": "Place", name: "Mazury" },
           { "@type": "Country", name: "Polska" },
         ],
         url: siteUrl,

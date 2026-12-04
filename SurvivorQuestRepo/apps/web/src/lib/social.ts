@@ -17,7 +17,7 @@ export type SocialProfile = {
 export const SOCIAL_PROFILES: readonly SocialProfile[] = [
   { network: "facebook", url: "https://www.facebook.com/profile.php?id=61594142406779" },
   // { network: "instagram", url: "https://www.instagram.com/..." },
-  // { network: "linkedin", url: "https://www.linkedin.com/company/..." },
+  { network: "linkedin", url: "https://www.linkedin.com/company/sq-events-pl" },
 ];
 
 /**
