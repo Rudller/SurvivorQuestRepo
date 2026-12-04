@@ -8,7 +8,7 @@ import { FAQ_ITEMS } from "@/features/landing/model/content";
 
 const TITLE = "Gry terenowe i eventy integracyjne dla firm | SQ-Events";
 const DESCRIPTION =
-  "Organizujemy gry terenowe, gry hotelowe i quizy drużynowe dla firm. Drużyny grają na tabletach z naszej autorskiej aplikacji, z rankingiem na żywo.";
+  "Gry terenowe, gry hotelowe i quizy drużynowe dla firm w Warszawie i na Mazowszu. Drużyny grają na tabletach z naszej aplikacji, z rankingiem na żywo.";
 
 /**
  * `keywords` is inert as far as Google is concerned — it has been ignored since

@@ -1,0 +1,28 @@
+# SQ-Events
+
+> SQ-Events (dawniej SurvivorQuest) organizuje gry terenowe, gry hotelowe i quiz drużynowy Ryzykanci dla firm. Działamy w Warszawie i na Mazowszu, m.in. w hotelach w okolicach Serocka i Zalewu Zegrzyńskiego, a na życzenie także w innych częściach Polski. Drużyny grają na tabletach w naszej własnej aplikacji SurvivorQuest, z rankingiem na żywo i zadaniami o firmie klienta.
+
+## Formaty
+
+- Gry hotelowe (np. Aura Restart Challenge, Black File, Ho-ho-hotel): integracja w hotelu lub centrum konferencyjnym, niezależna od pogody.
+- Gry terenowe (np. Cztery żywioły, Aura Restart Challenge Outdoor): miasto, park, las lub okolice hotelu, z mapą i kodami QR.
+- Ryzykanci: quiz drużynowy na wieczór, ok. 90 minut.
+
+## Dla kogo
+
+- Firmy organizujące wyjazdy i imprezy integracyjne, od kilkunastu do kilkuset osób.
+- Hotele konferencyjne, które chcą zaproponować gościom atrakcję integracyjną.
+- Agencje eventowe, które szukają gry do programu dla swojego klienta.
+
+## Najważniejsze informacje
+
+- Przywozimy tablety, prowadzących i scenariusz; nikt nie instaluje niczego na prywatnym telefonie.
+- Zadania w językach: polski, angielski, ukraiński, rosyjski.
+- Wycena: zwykle w ten sam dzień roboczy; cena zależy od liczby osób, długości gry i lokalizacji.
+
+## Kontakt
+
+- Strona: https://sq-events.pl
+- Oferta: https://sq-events.pl/oferta
+- E-mail: kontakt@survivorquest.pl
+- Telefon: +48 730 622 029

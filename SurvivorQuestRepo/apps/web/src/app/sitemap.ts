@@ -11,7 +11,7 @@ type RouteConfig = {
 const OFFERS_LAST_MODIFIED = new Date("2026-09-16");
 
 const ROUTE_CONFIG: Record<string, RouteConfig> = {
-  "/": { changeFrequency: "weekly", priority: 1, lastModified: new Date("2026-06-01") },
+  "/": { changeFrequency: "weekly", priority: 1, lastModified: new Date("2026-12-04") },
   "/oferta": { changeFrequency: "monthly", priority: 0.8, lastModified: OFFERS_LAST_MODIFIED },
   "/polityka-prywatnosci": { changeFrequency: "yearly", priority: 0.3, lastModified: new Date("2026-01-01") },
   "/polityka-cookies": { changeFrequency: "yearly", priority: 0.3, lastModified: new Date("2026-01-01") },

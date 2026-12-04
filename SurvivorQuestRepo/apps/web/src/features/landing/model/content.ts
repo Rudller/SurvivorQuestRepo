@@ -267,7 +267,17 @@ export const FAQ_ITEMS = [
   {
     question: "Gdzie może odbyć się event?",
     answer:
-      "W mieście, w parku, w hotelu lub centrum konferencyjnym, w którym organizujecie wyjazd integracyjny. Scenariusz i trasę układamy pod konkretne miejsce, więc gra działa tam, gdzie jesteście — nie przenosimy Was do naszej lokalizacji.",
+      "W mieście, w parku, w hotelu lub centrum konferencyjnym, w którym organizujecie wyjazd integracyjny. Scenariusz i trasę układamy pod konkretne miejsce, więc gra działa tam, gdzie jesteście — nie przenosimy Was do naszej lokalizacji. Na co dzień działamy w Warszawie i na całym Mazowszu, m.in. w hotelach w okolicach Serocka i Zalewu Zegrzyńskiego.",
+  },
+  {
+    question: "Na jakim obszarze działacie?",
+    answer:
+      "Najczęściej w Warszawie i województwie mazowieckim — m.in. w Serocku, nad Zalewem Zegrzyńskim i w hotelach konferencyjnych pod Warszawą. Dojeżdżamy też dalej w Polsce; koszt dojazdu uwzględniamy w wycenie.",
+  },
+  {
+    question: "Czy współpracujecie z hotelami i agencjami eventowymi?",
+    answer:
+      "Tak. Hotel może zamówić u nas grę hotelową lub terenową jako atrakcję dla gości konferencyjnych, a agencja eventowa — jako element programu dla swojego klienta. Przyjeżdżamy z tabletami, prowadzącymi i scenariuszem, więc po stronie hotelu czy agencji zostaje tylko termin i liczba uczestników.",
   },
   {
     question: "Czy aplikacja, w której gramy, jest Wasza?",

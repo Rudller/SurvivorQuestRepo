@@ -42,7 +42,7 @@ export const metadata: Metadata = {
     template: "%s",
   },
   description:
-    "Organizujemy gry terenowe, gry hotelowe i quizy drużynowe dla firm. Drużyny grają na tabletach z naszej autorskiej aplikacji, z rankingiem na żywo.",
+    "Gry terenowe, gry hotelowe i quizy drużynowe dla firm w Warszawie i na Mazowszu. Drużyny grają na tabletach z naszej aplikacji, z rankingiem na żywo.",
   openGraph: {
     locale: "pl_PL",
     type: "website",
@@ -108,13 +108,19 @@ export default function RootLayout({
         "@id": `${siteUrl}#service`,
         name: "Gry terenowe i eventy integracyjne dla firm",
         serviceType: "Organizacja eventów firmowych",
-        areaServed: {
-          "@type": "Country",
-          name: "Polska",
-        },
+        /* Region first: AI search and Google local results recommend firms by
+           place, and "Polska" alone made us a company from nowhere. Poland
+           stays last because we do travel further. */
+        areaServed: [
+          { "@type": "City", name: "Warszawa" },
+          { "@type": "AdministrativeArea", name: "województwo mazowieckie" },
+          { "@type": "City", name: "Serock" },
+          { "@type": "Place", name: "Zalew Zegrzyński" },
+          { "@type": "Country", name: "Polska" },
+        ],
         url: siteUrl,
         description:
-          "Gry terenowe, gry hotelowe i quiz drużynowy Ryzykanci dla firm — integracje prowadzone na tabletach, w autorskiej aplikacji SurvivorQuest, z rankingiem na żywo i scenariuszem o firmie klienta.",
+          "Gry terenowe, gry hotelowe i quiz drużynowy Ryzykanci dla firm w Warszawie i na Mazowszu — integracje prowadzone na tabletach, w autorskiej aplikacji SurvivorQuest, z rankingiem na żywo i scenariuszem o firmie klienta.",
         provider: {
           "@id": `${siteUrl}#organization`,
         },
