@@ -182,3 +182,47 @@ jobs:
               attempt=$((attempt + 1))
               sleep 5
             done
+
+  # Po udanym deployu zgłasza strony do IndexNow (Bing, a przez niego wyszukiwanie
+  # ChatGPT), żeby nowe i zmienione podstrony zostały przeskanowane od razu.
+  # Tylko gdy zmieniła się strona (apps/web) — backend/admin/mobile nie zmieniają
+  # treści do indeksowania. Błąd tego kroku nie oznacza nieudanego deployu.
+  indexnow:
+    needs: deploy
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+
+      - name: Check whether the website changed
+        id: web-changed
+        shell: bash
+        run: |
+          set -euo pipefail
+          BASE_SHA="${{ github.event.before }}"
+          HEAD_SHA="${{ github.sha }}"
+          if [ -z "${BASE_SHA}" ] || [ "${BASE_SHA}" = "0000000000000000000000000000000000000000" ] || ! git cat-file -e "${BASE_SHA}" 2>/dev/null; then
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          if git diff --name-only "${BASE_SHA}" "${HEAD_SHA}" | grep -q '^SurvivorQuestRepo/apps/web/'; then
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "apps/web unchanged — skipping IndexNow."
+          fi
+
+      - name: Set up Node
+        if: steps.web-changed.outputs.changed == 'true'
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Submit sitemap URLs to IndexNow
+        if: steps.web-changed.outputs.changed == 'true'
+        env:
+          DOMAIN: ${{ secrets.PROD_DOMAIN }}
+        run: node SurvivorQuestRepo/apps/web/scripts/indexnow.mjs "https://$(printf '%s' "${DOMAIN}" | tr -d '\r\n')"
