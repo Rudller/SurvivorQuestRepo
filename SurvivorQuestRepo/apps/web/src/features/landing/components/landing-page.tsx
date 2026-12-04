@@ -326,6 +326,12 @@ export function LandingPage({
               <Link href="/o-nas" className="underline-offset-4 hover:text-amber hover:underline">
                 Kto stoi za SQ-Events
               </Link>
+              <Link href="/dla-hoteli-i-agencji" className="underline-offset-4 hover:text-amber hover:underline">
+                Dla hoteli i agencji
+              </Link>
+              <Link href="/poradniki" className="underline-offset-4 hover:text-amber hover:underline">
+                Poradniki
+              </Link>
               <a
                 href={GOOGLE_BUSINESS_PROFILE_URL}
                 target="_blank"

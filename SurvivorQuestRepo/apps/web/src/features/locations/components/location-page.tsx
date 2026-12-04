@@ -9,6 +9,7 @@ import {
 import { getSiteUrl, toAbsoluteUrl } from "@/lib/site-url";
 import { EVENT_FORMATS, PROCESS_STEPS } from "@/features/landing/model/content";
 import { APP_PAGE_PATH } from "@/features/app-showcase/model/app-showcase";
+import { PARTNERS_PAGE_PATH } from "@/features/partners/model/partners";
 import {
   LOCATION_AREAS,
   toLocationPath,
@@ -218,6 +219,14 @@ export function LocationPage({ area }: { area: LocationArea }) {
             </Link>
           </div>
         </section>
+
+        <p className="text-sm text-ivory-muted sm:text-base">
+          Prowadzisz hotel konferencyjny albo agencję eventową?{" "}
+          <Link href={PARTNERS_PAGE_PATH} className="text-amber underline-offset-4 hover:underline">
+            Zobacz, jak współpracujemy z hotelami i agencjami
+          </Link>
+          .
+        </p>
 
         <nav aria-label="Inne obszary" className="text-sm text-ivory-faint">
           <p>Działamy też tutaj:</p>

@@ -20,6 +20,15 @@
 - Zadania w językach: polski, angielski, ukraiński, rosyjski.
 - Wycena: zwykle w ten sam dzień roboczy; cena zależy od liczby osób, długości gry i lokalizacji.
 
+## Dla hoteli i agencji eventowych
+
+- [Gry integracyjne dla hoteli i agencji](https://sq-events.pl/dla-hoteli-i-agencji): hotel konferencyjny może zaproponować grupom gotową grę hotelową (scenariusz pod obiekt, niezależna od pogody, sprzęt i prowadzący po naszej stronie); agencja eventowa może dodać grę do programu klienta — także pod marką agencji (white label), scenariusz pod klienta, prowadzenie na miejscu, wycena zwykle w ten sam dzień roboczy.
+
+## Poradniki
+
+- [Integracja w hotelu zimą: pomysły na grę bez wychodzenia na mróz](https://sq-events.pl/poradniki/integracja-w-hotelu-zima): gra hotelowa, gra detektywistyczna, świąteczna gra na wigilię firmową, wieczorny quiz drużynowy i praktyczne wskazówki planowania.
+- [Gra terenowa na tabletach: dlaczego lepsza niż karta z długopisem i prywatne telefony](https://sq-events.pl/poradniki/gra-terenowa-na-tabletach): mapa i kody QR, ranking na żywo, podgląd drużyn dla prowadzącego, duże grupy i równoległe trasy, o czym pamiętać.
+
 ## Kto stoi za firmą
 
 - [O nas](https://sq-events.pl/o-nas): Michał Rutkowski — założyciel i twórca aplikacji SurvivorQuest; wcześniej 12 lat jako event manager przy Hard-Team (ponad 150 eventów firmowych, grupy do 1500 osób). Agnieszka Rutkowska — event manager, 3 lata prowadzenia gier integracyjnych przy Hard-Team.
