@@ -1,6 +1,9 @@
 import Image from "next/image";
 import type { CSSProperties } from "react";
 import Link from "next/link";
+import { SiteHeader } from "@/components/site-header";
+import { GOOGLE_BUSINESS_PROFILE_URL } from "@/lib/social";
+import { LOCATION_AREAS, toLocationPath } from "@/features/locations/model/locations";
 import {
   CUSTOM_TECH,
   EVENT_FORMATS,
@@ -11,12 +14,11 @@ import {
 } from "@/features/landing/model/content";
 import type { HeroSlide } from "@/features/landing/lib/hero-slides";
 import { withQuoteSubject } from "@/features/landing/lib/quote-href";
+import { FaqItem } from "./faq-item";
 import { FormatShowcase } from "./format-showcase";
 import { HeroCarousel } from "./hero-carousel";
 import { LineIcon } from "./line-icon";
 import { RevealOnView } from "./reveal-on-view";
-import { LandingNav } from "./landing-nav";
-import { LandingHeaderVisibilityController } from "./landing-header-visibility-controller";
 import { SectionHeading } from "./section-heading";
 import { Wordmark } from "@/components/wordmark";
 
@@ -30,14 +32,6 @@ type LandingPageProps = {
   adminHref: string;
 };
 
-const LANDING_NAV_ITEMS = [
-  { href: "#formaty", label: "Formaty" },
-  { href: "#dlaczego", label: "Dlaczego my" },
-  { href: "#jak-pracujemy", label: "Jak pracujemy" },
-  { href: "#technologia", label: "Technologia" },
-  { href: "#faq", label: "FAQ" },
-  { href: "#kontakt", label: "Kontakt" },
-] as const;
 
 /**
  * Sections are full-bleed blocks of solid colour that meet edge to edge.
@@ -68,25 +62,7 @@ export function LandingPage({
 
   return (
     <>
-      <LandingHeaderVisibilityController />
-      <header
-        id="landing-top-bar"
-        className="sticky top-0 z-30 w-full bg-obsidian/92 backdrop-blur-xl transition-transform duration-300 supports-[backdrop-filter]:bg-obsidian/78"
-      >
-        <div className="mx-auto flex w-full max-w-6xl items-center justify-between gap-4 px-4 py-3 sm:px-6 lg:px-8">
-          <div className="flex items-center gap-3">
-            <Image src="/logo-sq-events.png" alt="Logo SQ-Events" width={67} height={40} className="h-10 w-auto" />
-            <div>
-              <p className="text-[11px] font-medium">
-                <Wordmark />
-              </p>
-              <p className="text-xs text-ivory-muted">Interaktywne gry dla firm</p>
-            </div>
-          </div>
-
-          <LandingNav items={LANDING_NAV_ITEMS} />
-        </div>
-      </header>
+      <SiteHeader isHomePage />
 
       <main className="flex w-full flex-col">
         <HeroCarousel slides={heroSlides} innerClassName={SECTION_INNER} quoteHrefBase={quoteHrefBase} />
@@ -237,27 +213,7 @@ export function LandingPage({
             />
             <div className="mt-10 max-w-3xl space-y-7">
               {FAQ_ITEMS.map((item) => (
-                <details key={item.question} className="group">
-                  {/*
-                    The question is a real h3, not a styled span: it reads as a
-                    heading, so it should be one. `summary` accepts flow content,
-                    and the typography classes moved across unchanged.
-                  */}
-                  <summary className="flex cursor-pointer list-none items-start justify-between gap-4 [&::-webkit-details-marker]:hidden">
-                    <h3 className="text-sm font-semibold text-ivory sm:text-base">{item.question}</h3>
-                    <span
-                      aria-hidden
-                      className="mt-0.5 inline-flex size-5 shrink-0 items-center justify-center text-lg text-ivory-faint transition-transform duration-300 group-open:rotate-45"
-                    >
-                      +
-                    </span>
-                  </summary>
-                  <div className="grid grid-rows-[0fr] transition-all duration-300 ease-out group-open:grid-rows-[1fr]">
-                    <div className="overflow-hidden">
-                      <p className="mt-3 text-sm leading-relaxed text-ivory-muted">{item.answer}</p>
-                    </div>
-                  </div>
-                </details>
+                <FaqItem key={item.question} question={item.question} answer={item.answer} />
               ))}
             </div>
           </div>
@@ -353,7 +309,34 @@ export function LandingPage({
               </Link>
             </section>
 
+            <nav aria-label="Obszar działania" className="grid gap-1 text-sm text-ivory-muted">
+              <p className="text-xs font-semibold uppercase tracking-[0.14em] text-ivory-faint">Gdzie działamy</p>
+              {LOCATION_AREAS.map((area) => (
+                <Link
+                  key={area.slug}
+                  href={toLocationPath(area)}
+                  className="underline-offset-4 hover:text-amber hover:underline"
+                >
+                  {area.name}
+                </Link>
+              ))}
+            </nav>
+
             <nav aria-label="Linki stopki" className="grid gap-1 text-sm text-ivory-muted">
+              <Link href="/o-nas" className="underline-offset-4 hover:text-amber hover:underline">
+                Kto stoi za SQ-Events
+              </Link>
+              <a
+                href={GOOGLE_BUSINESS_PROFILE_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="underline-offset-4 hover:text-amber hover:underline"
+              >
+                Opinie w Google
+              </a>
+              <Link href="/aplikacja" className="underline-offset-4 hover:text-amber hover:underline">
+                Nasza aplikacja
+              </Link>
               <Link href="/polityka-prywatnosci" className="underline-offset-4 hover:text-amber hover:underline">
                 Polityka prywatności
               </Link>

@@ -272,7 +272,7 @@ export const FAQ_ITEMS = [
   {
     question: "Na jakim obszarze działacie?",
     answer:
-      "Najczęściej w Warszawie i województwie mazowieckim — m.in. w Serocku, nad Zalewem Zegrzyńskim i w hotelach konferencyjnych pod Warszawą. Dojeżdżamy też dalej w Polsce; koszt dojazdu uwzględniamy w wycenie.",
+      "Najczęściej w Warszawie i województwie mazowieckim — m.in. w Serocku, nad Zalewem Zegrzyńskim i w hotelach konferencyjnych pod Warszawą. Na życzenie dojeżdżamy też dalej w Polsce.",
   },
   {
     question: "Czy współpracujecie z hotelami i agencjami eventowymi?",

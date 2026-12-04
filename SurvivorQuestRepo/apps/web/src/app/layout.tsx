@@ -5,6 +5,7 @@ import { CookieConsentBanner } from "@/features/cookies/components/cookie-consen
 import { EVENT_FORMATS } from "@/features/landing/model/content";
 import { getContactEmail, getContactPhone, toDialablePhone } from "@/lib/contact";
 import { OG_IMAGE, getSiteUrl, toAbsoluteUrl } from "@/lib/site-url";
+import { GOOGLE_BUSINESS_PROFILE_URL, SOCIAL_PROFILES } from "@/lib/social";
 import "./globals.css";
 
 /**
@@ -80,6 +81,9 @@ export default function RootLayout({
         alternateName: BRAND_ALTERNATE_NAMES,
         url: siteUrl,
         logo: toAbsoluteUrl("/icon-512.png"),
+        foundingDate: "2025-11",
+        founder: { "@id": `${siteUrl}/o-nas#michal-rutkowski` },
+        sameAs: [...SOCIAL_PROFILES.map((profile) => profile.url), GOOGLE_BUSINESS_PROFILE_URL],
         email: contactEmail,
         telephone: toDialablePhone(contactPhone),
         contactPoint: [
